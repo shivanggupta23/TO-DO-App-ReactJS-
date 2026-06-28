@@ -1,0 +1,4 @@
+node_modules/
+backend/data/todos.json
+frontend/build/
+.env
